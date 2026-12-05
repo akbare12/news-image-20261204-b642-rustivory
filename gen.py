@@ -75,7 +75,7 @@ main=[
 # grid 2 cols x 6 rows
 for i,(num,kick,head,body,src) in enumerate(main):
     col=i%2; row=i//2; x=12+col*318; y=222+row*80
-    box(x,y,x+310,y+74,WHITE,LINE,1)
+    box(x,y,x+310,y+74,(238,214,175) if row%2 else WHITE,LINE,1)
     d.ellipse([x+8,y+8,x+34,y+34],fill=RUST)
     d.text((x+21,y+21),num,font=FB(13),fill=WHITE,anchor="mm")
     d.text((x+40,y+7),kick,font=FB(11),fill=RUST2)
